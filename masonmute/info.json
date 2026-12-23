@@ -1,0 +1,8 @@
+{
+    "author" : ["AgentePanela"],
+    "install_msg" : "Cog do masonmute instalada! Use `[p]mason config <alvo> <canal>` pra configurar.",
+    "name" : "MasonMute",
+    "short" : "Qualquer um pode mutar o mason!!!",
+    "description" : "-",
+    "tags" : ["mute"]
+}
